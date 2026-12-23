@@ -1,7 +1,7 @@
 % Andrew Hunt — resume. Build: `make` (tectonic). Source of truth for the PDF on andrewrhunt.me.
 % Entries marked TODO need details from Andrew (LinkedIn export or paste).
-\documentclass[10.5pt,letterpaper]{article}
-\usepackage[margin=0.7in,top=0.6in,bottom=0.6in]{geometry}
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=0.6in,top=0.5in,bottom=0.5in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
 \usepackage{microtype}
@@ -17,7 +17,7 @@
 \setlength{\parindent}{0pt}
 \setlist[itemize]{leftmargin=1.1em,itemsep=1pt,topsep=2pt,parsep=0pt,label={\color{muted}\textbullet}}
 \titleformat{\section}{\large\scshape\color{accent}}{}{0pt}{}[\vspace{-6pt}{\color{muted!50}\rule{\linewidth}{0.4pt}}]
-\titlespacing*{\section}{0pt}{10pt}{5pt}
+\titlespacing*{\section}{0pt}{7pt}{4pt}
 
 % \role{Company}{Title}{Location}{Dates}
 \newcommand{\role}[4]{\textbf{#1}\hfill{\color{muted}#3}\\\textit{#2}\hfill{\color{muted}#4}\par}
@@ -31,48 +31,64 @@
    \href{https://github.com/andrewrhunt}{github.com/andrewrhunt}}\par}
 
 \section{Summary}
-% TODO: 2–3 lines. LinkedIn About starts "At Pave, I help empower compensation teams with AI."
-Compensation and data professional helping compensation teams work with AI. % TODO
+Compensation engineer helping compensation teams become AI-native. Six years of compensation and people analytics
+consulting, with clients ranging from bulge-bracket investment banks and asset managers to pre-seed startups.
 
 \section{Experience}
-\role{Pave}{TODO title}{New York, NY}{TODO -- Present}
+% \role{Company}{Title}{Location}{Dates}; a second title at the same company uses \subrole
+\newcommand{\subrole}[2]{\textit{#1}\hfill{\color{muted}#2}\par}
+
+\role{Pave}{Compensation Engineer}{New York, NY}{Aug 2026 -- Present}
 \begin{itemize}
-  \item TODO (Pave Agent, the AI compensation analyst; customer work with compensation teams)
+  \item Help compensation teams of all sizes adopt AI with Pave Agent, for merit cycle forecasts, budgeting and operations,
+        market pricing, benchmarking, analytics, reporting and enablement.
+  \item Turn customer challenges into reusable skills, workflows and artifacts. % TODO: a metric or example
+\end{itemize}
+\subrole{Customer Success Engineer}{Aug 2025 -- Aug 2026}
+\begin{itemize}
+  \item TODO: what you owned as a CSE (accounts, implementations, tooling)
 \end{itemize}
 
-% TODO: roles between McLagan and Pave (LinkedIn lists ~9 entries in all)
+\role{Wiz}{Senior GTM Data Analyst}{New York, NY}{Jan 2025 -- Aug 2025}
+\begin{itemize}
+  \item TODO: go-to-market analytics work (pipeline, territory, sales reporting?)
+\end{itemize}
 
-\role{McLagan}{Analyst}{Stamford, CT}{Oct 2018 -- TODO}
+\role{Aon (McLagan)}{People Analytics -- Analytics Engineer}{New York, NY}{Mar 2022 -- Jan 2025}
+\begin{itemize}
+  \item TODO: analytics engineering work (pipelines, models, tools you built)
+\end{itemize}
+\subrole{Senior Compensation Data Analyst}{Feb 2021 -- Mar 2022}
+\subrole{Compensation Data Analyst \,{\color{muted}(Stamford, CT)}}{Oct 2018 -- Feb 2021}
 \begin{itemize}
   \item Created market practice studies and private banker performance reports for wealth management clients.
   \item Analyzed incentive plans and job architectures, and built executive benchmarks for consulting projects.
-  \item Managed compensation survey participation for regional private banks.
-  \item Automated report generation and data cleansing with Visual Basic.
+  \item Ran compensation survey participation for regional private banks; automated reporting and data cleansing in VBA.
 \end{itemize}
 
-\role{RADiCAL}{Product Manager}{New York, NY}{Feb 2018 -- Sep 2018}
+\role{RADiCAL}{Product Data Analyst}{New York, NY}{Feb 2018 -- Oct 2018}
 \begin{itemize}
   \item Tracked engagement and retention KPIs; grew the email newsletter by 7,000 subscribers.
   \item Ran user research surveys and set up CRM to establish pre-launch commercial partnerships.
 \end{itemize}
 
-\role{Nutrafol}{Digital Analytics Coordinator (seasonal)}{New York, NY}{Feb 2017 -- Aug 2017}
+\role{Nutrafol}{Digital Analytics Intern}{New York, NY}{Feb 2017 -- Aug 2017}
 \begin{itemize}
-  \item Reported e-commerce performance to executives; measured site changes with Google Analytics and A/B tests (VWO).
+  \item Reported weekly e-commerce KPIs to executives; measured site changes with Google Analytics, KissMetrics and A/B tests (VWO).
 \end{itemize}
 
 \section{Education}
-\role{Georgia Institute of Technology}{M.S. Computer Science (OMSCS)}{Online}{2024 -- 2027 (expected)} % TODO confirm specialization
+\role{Georgia Institute of Technology}{M.S. Computer Science (OMSCS)}{Online}{Aug 2024 -- Aug 2027 (expected)}
 \vspace{3pt}
 \role{Fordham University}{B.A. Economics, Minor in Computer Science}{New York, NY}{Dec 2017}
 
-\section{Certifications}
-Databricks Fundamentals (2024) \,·\, Tableau Analyst (2020) \,·\, Udacity Data Analyst Nanodegree (2020)
+\section{Certifications \& Honors}
+Databricks Fundamentals (2024) \,·\, Tableau Analyst (2020) \,·\, Udacity Data Analyst Nanodegree (2020) \,·\, Alfred A. Rube Scholar, National Forensic League (2012)
 
 \section{Skills}
 \begin{tabularx}{\linewidth}{@{}l X@{}}
-  \textbf{Languages} & Python, SQL, VBA, Bash, \LaTeX \quad % TODO
-  \\ \textbf{Tools} & Tableau, Databricks, Excel, Git, Linux/NixOS % TODO
+  \textbf{Domain} & Compensation design and benchmarking, people analytics, AI implementation, account management
+  \\ \textbf{Technical} & Python, SQL, Tableau, Databricks, Excel/VBA, Git, Linux % TODO: dbt? Snowflake? confirm
   \\ \textbf{Spoken} & English (native), Spanish (limited working)
 \end{tabularx}
 
