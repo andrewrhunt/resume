@@ -1,0 +1,23 @@
+name: Build resume PDF
+on:
+  push:
+    branches: [main]
+    paths: ["resume.tex", ".github/workflows/build.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: xu-cheng/latex-action@v3
+        with:
+          root_file: resume.tex
+      - name: Publish as the latest release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ github.run_number }}
+          name: Resume ${{ github.run_number }} (${{ github.sha }})
+          files: resume.pdf
+          make_latest: true

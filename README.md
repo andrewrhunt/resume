@@ -1,6 +1,10 @@
 # Resume
 
-LaTeX source for Andrew Hunt's resume. The PDF on andrewrhunt.me is built from this.
+Andrew Hunt's resume, in LaTeX.
 
-Build: `latexmk` (reads `.latexmkrc`; output `resume.pdf`). Clean: `latexmk -C`.
-On alexandria, TeX Live comes from the NixOS config (`texlive.combine`, 2026-12-23).
+**[Download the latest PDF](https://github.com/andrewrhunt/resume/releases/latest/download/resume.pdf)** · also at [andrewrhunt.me/resume](https://andrewrhunt.me/resume)
+
+Every push to `main` that changes `resume.tex` builds the PDF with GitHub Actions and publishes it as a new release,
+so the link above always points at the current version and the release list is the history.
+
+Local build: `latexmk` (settings in `.latexmkrc`; output `resume.pdf`).
