@@ -1,0 +1,79 @@
+% Andrew Hunt — resume. Build: `make` (tectonic). Source of truth for the PDF on andrewrhunt.me.
+% Entries marked TODO need details from Andrew (LinkedIn export or paste).
+\documentclass[10.5pt,letterpaper]{article}
+\usepackage[margin=0.7in,top=0.6in,bottom=0.6in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tabularx}
+
+\definecolor{accent}{HTML}{3A6EA5}
+\definecolor{muted}{HTML}{666666}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlist[itemize]{leftmargin=1.1em,itemsep=1pt,topsep=2pt,parsep=0pt,label={\color{muted}\textbullet}}
+\titleformat{\section}{\large\scshape\color{accent}}{}{0pt}{}[\vspace{-6pt}{\color{muted!50}\rule{\linewidth}{0.4pt}}]
+\titlespacing*{\section}{0pt}{10pt}{5pt}
+
+% \role{Company}{Title}{Location}{Dates}
+\newcommand{\role}[4]{\textbf{#1}\hfill{\color{muted}#3}\\\textit{#2}\hfill{\color{muted}#4}\par}
+
+\begin{document}
+
+{\centering
+  {\LARGE\textbf{Andrew Hunt}}\\[3pt]
+  {\color{muted}New York, NY \,·\, \href{mailto:hunt.andrew.r@gmail.com}{hunt.andrew.r@gmail.com} \,·\,
+   \href{https://andrewrhunt.me}{andrewrhunt.me} \,·\, \href{https://www.linkedin.com/in/andrewrhunt/}{linkedin.com/in/andrewrhunt} \,·\,
+   \href{https://github.com/andrewrhunt}{github.com/andrewrhunt}}\par}
+
+\section{Summary}
+% TODO: 2–3 lines. LinkedIn About starts "At Pave, I help empower compensation teams with AI."
+Compensation and data professional helping compensation teams work with AI. % TODO
+
+\section{Experience}
+\role{Pave}{TODO title}{New York, NY}{TODO -- Present}
+\begin{itemize}
+  \item TODO (Pave Agent, the AI compensation analyst; customer work with compensation teams)
+\end{itemize}
+
+% TODO: roles between McLagan and Pave (LinkedIn lists ~9 entries in all)
+
+\role{McLagan}{Analyst}{Stamford, CT}{Oct 2018 -- TODO}
+\begin{itemize}
+  \item Created market practice studies and private banker performance reports for wealth management clients.
+  \item Analyzed incentive plans and job architectures, and built executive benchmarks for consulting projects.
+  \item Managed compensation survey participation for regional private banks.
+  \item Automated report generation and data cleansing with Visual Basic.
+\end{itemize}
+
+\role{RADiCAL}{Product Manager}{New York, NY}{Feb 2018 -- Sep 2018}
+\begin{itemize}
+  \item Tracked engagement and retention KPIs; grew the email newsletter by 7,000 subscribers.
+  \item Ran user research surveys and set up CRM to establish pre-launch commercial partnerships.
+\end{itemize}
+
+\role{Nutrafol}{Digital Analytics Coordinator (seasonal)}{New York, NY}{Feb 2017 -- Aug 2017}
+\begin{itemize}
+  \item Reported e-commerce performance to executives; measured site changes with Google Analytics and A/B tests (VWO).
+\end{itemize}
+
+\section{Education}
+\role{Georgia Institute of Technology}{M.S. Computer Science (OMSCS)}{Online}{2024 -- 2027 (expected)} % TODO confirm specialization
+\vspace{3pt}
+\role{Fordham University}{B.A. Economics, Minor in Computer Science}{New York, NY}{Dec 2017}
+
+\section{Certifications}
+Databricks Fundamentals (2024) \,·\, Tableau Analyst (2020) \,·\, Udacity Data Analyst Nanodegree (2020)
+
+\section{Skills}
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+  \textbf{Languages} & Python, SQL, VBA, Bash, \LaTeX \quad % TODO
+  \\ \textbf{Tools} & Tableau, Databricks, Excel, Git, Linux/NixOS % TODO
+  \\ \textbf{Spoken} & English (native), Spanish (limited working)
+\end{tabularx}
+
+\end{document}
